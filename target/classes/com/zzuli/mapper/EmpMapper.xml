@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.zzuli.mapper.EmpMapper">
+    <insert id="insert">
+        insert into emp (username, password, name, gender, phone, job_id, dept_id, entry_date, create_time, update_time)
+        values (#{username}, #{password}, #{name}, #{gender}, #{phone}, #{job}, #{deptId}, #{entryDate}, #{createTime}, #{updateTime})
+    </insert>
+    <update id="updateById">
+        update emp set username = #{username}, name = #{name}, gender = #{gender}, phone = #{phone}, job_id = #{job},  entry_date = #{entryDate}, update_time = #{updateTime} where id = #{id}
+    </update>
+    <delete id="deleteById">
+        delete from emp where id = #{id}
+    </delete>
+
+    <select id="getByUsername" resultType="com.zzuli.pojo.Emp">
+        select * from emp where username = #{username}
+    </select>
+    <select id="selectEmps" resultType="com.zzuli.pojo.Emp">
+        select e.job_id job, e.id, e.name, e.gender, e.phone, e.entry_date, e.create_time, e.update_time from emp e, job j
+        <where>
+            e.job_id = j.id
+            <if test="name != null and name != ''">
+                and e.name like concat('%', #{name}, '%')
+            </if>
+            <if test="job != null">
+                and e.job_id = #{job}
+            </if>
+        </where>
+    </select>
+    <select id="getJobOption" resultType="java.util.Map">
+        select id, name from job
+    </select>
+    <select id="selectById" resultType="com.zzuli.pojo.Emp">
+        select job_id job, id,username,  name, gender, phone, entry_date, create_time, update_time from emp where id = #{id}
+    </select>
+</mapper>
