@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="96fb8ebf-cf60-4d10-9af6-828157937182" name="Changes" comment="demo2">
+    <list default="true" id="96fb8ebf-cf60-4d10-9af6-828157937182" name="Changes" comment="demo3">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/zzuli/controller/GitTest2.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -29,8 +30,25 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Moci-Boop"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Moci-Boop/hellogit.git",
+    "accountId": "be3e6fc2-1451-430d-a813-9326e394f793"
+  }
+}]]></component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -48,61 +66,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000035421395" />
-      <entry key="S5" value="1.0008670935354382" />
-      <entry key="S10" value="1.057821558544059" />
-      <entry key="S30" value="1.9705514907868178" />
-      <entry key="S60" value="2.9898904845185714" />
-      <entry key="M2" value="4.047098283735299" />
-      <entry key="M5" value="5.71940615910628" />
-      <entry key="M10" value="8.171395217808865" />
-      <entry key="M15" value="10.939111477611261" />
-      <entry key="M30" value="17.974946160306082" />
-      <entry key="H1" value="25.964232232522416" />
-      <entry key="H2" value="35.362644344123254" />
-      <entry key="H4" value="54.81016748358089" />
-      <entry key="D1" value="142.08802512733783" />
-      <entry key="W1" value="180.31910446767685" />
+      <entry key="MS100" value="1.1637991754822954" />
+      <entry key="MS500" value="1.6964057403345176" />
+      <entry key="S2" value="1.9135147952580784" />
+      <entry key="S5" value="1.9644644721501885" />
+      <entry key="S10" value="1.9820715208935593" />
+      <entry key="S30" value="1.9939877657788538" />
+      <entry key="S60" value="1.9969893508853813" />
+      <entry key="M2" value="1.9984935407363196" />
+      <entry key="M5" value="1.9994486261202384" />
+      <entry key="M10" value="2.0162016006909997" />
+      <entry key="M15" value="2.1473062519632835" />
+      <entry key="M30" value="3.9265209550109517" />
+      <entry key="H1" value="10.566588058079075" />
+      <entry key="H2" value="22.73387244150391" />
+      <entry key="H4" value="44.38877448862054" />
+      <entry key="D1" value="139.7103597962248" />
+      <entry key="W1" value="183.95581622368888" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="3.8037835082912245E-286" />
-      <entry key="S2" value="4.4162530236875857E-72" />
-      <entry key="S5" value="2.870923228205526E-29" />
-      <entry key="S10" value="5.3580996894473E-15" />
-      <entry key="S30" value="1.7498611797106432E-5" />
-      <entry key="S60" value="0.004183152730448563" />
-      <entry key="M2" value="0.06482142902933001" />
-      <entry key="M5" value="0.38770097929947084" />
-      <entry key="M10" value="1.15137102373704" />
-      <entry key="M15" value="2.082278907070076" />
-      <entry key="M30" value="4.5571480010530445" />
-      <entry key="H1" value="8.4830477460094" />
-      <entry key="H2" value="15.300697675374423" />
-      <entry key="H4" value="29.239147960731852" />
-      <entry key="D1" value="88.26188759425233" />
-      <entry key="W1" value="113.8614934130646" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.8129802798360674E-287" />
+      <entry key="S10" value="4.25791061418164E-144" />
+      <entry key="S30" value="1.6208102706488235E-48" />
+      <entry key="S60" value="1.2731104707231094E-24" />
+      <entry key="M2" value="1.128324483052061E-12" />
+      <entry key="M5" value="1.6738735380794573E-5" />
+      <entry key="M10" value="0.004679363697672226" />
+      <entry key="M15" value="0.03902570949823804" />
+      <entry key="M30" value="0.526695733708233" />
+      <entry key="H1" value="2.80681382098078" />
+      <entry key="H2" value="8.782694619082635" />
+      <entry key="H4" value="22.135418271696338" />
+      <entry key="D1" value="84.71141880013437" />
+      <entry key="W1" value="114.00552081414337" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9526379980439373" />
-      <entry key="MS500" value="0.9903428719330246" />
-      <entry key="S2" value="0.9975769286458619" />
-      <entry key="S5" value="0.9998638002192031" />
-      <entry key="S10" value="1.05593741895468" />
-      <entry key="S30" value="1.961389888901347" />
-      <entry key="S60" value="2.9844280238766996" />
-      <entry key="M2" value="4.104245080768369" />
-      <entry key="M5" value="6.101440205596753" />
-      <entry key="M10" value="9.315798584504446" />
-      <entry key="M15" value="13.012516325680894" />
-      <entry key="M30" value="22.521220407535047" />
-      <entry key="H1" value="34.436782335302425" />
-      <entry key="H2" value="50.65429333335786" />
-      <entry key="H4" value="84.04143934078502" />
-      <entry key="D1" value="230.34638017515047" />
-      <entry key="W1" value="294.17995728843204" />
+      <entry key="MS100" value="1.055143237995852" />
+      <entry key="MS500" value="1.6628529214282286" />
+      <entry key="S2" value="1.9039378382686027" />
+      <entry key="S5" value="1.960522078478512" />
+      <entry key="S10" value="1.980081036008944" />
+      <entry key="S30" value="1.9933199191849231" />
+      <entry key="S60" value="1.9966548795002301" />
+      <entry key="M2" value="1.9983261677109725" />
+      <entry key="M5" value="1.9993982176762664" />
+      <entry key="M10" value="2.020823690682903" />
+      <entry key="M15" value="2.1861679154767337" />
+      <entry key="M30" value="4.452066093575789" />
+      <entry key="H1" value="13.370087130082327" />
+      <entry key="H2" value="31.511482738224856" />
+      <entry key="H4" value="66.51827853762252" />
+      <entry key="D1" value="224.41839326306777" />
+      <entry key="W1" value="297.96069629956105" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -110,6 +128,9 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3MSqhAHttSCD1NHEbWpoNphnwjr" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -128,7 +149,7 @@
     "Spring Boot.EmployeeManagementApplication (1).executor": "Debug",
     "Spring Boot.EmployeeManagementApplication.executor": "Debug",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "b1",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
@@ -194,7 +215,19 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="HEAD" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>
@@ -203,6 +236,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="demo1" />
     <MESSAGE value="demo2" />
-    <option name="LAST_COMMIT_MESSAGE" value="demo2" />
+    <MESSAGE value="demo3" />
+    <option name="LAST_COMMIT_MESSAGE" value="demo3" />
   </component>
 </project>
